@@ -1,0 +1,38 @@
+# Dependencies - DON'T commit these!
+lib/
+forge-std/
+openzeppelin-contracts/
+
+# Build artifacts
+out/
+cache/
+broadcast/
+
+# Foundry lock file
+foundry.lock
+
+# Environment files
+.env
+.env.local
+
+# Test outputs
+test_output_*.txt
+gas_report.txt
+fuzz_test_failures.txt
+project4_report_*/
+
+# Scripts
+script/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# GitHub Actions
+.github/
